@@ -1,6 +1,6 @@
 ## Olá meu nome é Arthur Falcomer
 
-Sou Desenvolvedor Front-End e Desenvolvedor Back-End em formação em Java.
+Sou Desenvolvedor Front-End e Desenvolvedor Full-Stack, atuando com: ASP Classic, C#, SQL Server, Python, HTML, CSS e JavaScript
 
 
 ## Linguagens
